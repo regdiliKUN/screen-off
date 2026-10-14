@@ -1,0 +1,20 @@
+# 让 Git 自己判断文本 / 二进制
+* text=auto
+
+# Windows 脚本必须保持 CRLF，否则可能出现解析问题
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+
+# 跨平台源码统一 LF
+*.py    text eol=lf
+*.md    text eol=lf
+
+# VBS 使用 UTF-16LE 编码（含 NUL 字节），Git 无法按文本 diff
+*.vbs   binary
+
+# 二进制资源
+*.ico   binary
+*.png   binary
+
+# 中文文件名在部分平台会被转义显示，关掉 quotepath 更友好
+# （此设置需在本地执行：git config --global core.quotepath false）
