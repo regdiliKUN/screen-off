@@ -85,4 +85,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Package.ps1
 
 ## 许可
 
-[MIT](LICENSE)
+[AGPL-3.0](LICENSE)
