@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 # ScreenOff · 一键息屏 2.0
 
 双击 `ScreenOff.exe`，等待输入静止约 0.8 秒后关闭显示器。移动鼠标或按键即可唤醒。
